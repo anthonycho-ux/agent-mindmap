@@ -1,0 +1,9 @@
+# Allowlist: only code and docs are public. All session data, logs, keys, renders stay local.
+*
+!*/
+!.gitignore
+!README.md
+!claude/parse.cjs
+!hermes/assemble.cjs
+!extract/extract.cjs
+!extract/bulk.cjs
