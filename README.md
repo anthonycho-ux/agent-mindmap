@@ -35,3 +35,7 @@ node extract/bulk.cjs            # runs everything pending
 ## Status
 
 Harvest and extraction work. The map view (Part 2) is not built yet.
+
+## What it found
+
+4,401 conversations across three agents, extracted in 64 minutes.
