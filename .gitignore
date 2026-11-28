@@ -7,3 +7,4 @@
 !hermes/assemble.cjs
 !extract/extract.cjs
 !extract/bulk.cjs
+!ledger/open-loops.cjs
